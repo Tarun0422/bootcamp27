@@ -25,6 +25,6 @@ class consonent
             }
         }
 
-        System.out.println("Total consonants = " + c);
+        System.out.print("Total consonants = " + c);
     }
 }
